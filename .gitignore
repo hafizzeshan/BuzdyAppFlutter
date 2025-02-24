@@ -83,7 +83,6 @@ Thumbs.db
 
 # IDE files
 .idea/
-.vscode/
 **/*.iml
 **/*.ipr
 **/*.iws
@@ -107,3 +106,5 @@ Thumbs.db
 *.so
 *.dylib
 *.dll
+config.bat
+node_modules
